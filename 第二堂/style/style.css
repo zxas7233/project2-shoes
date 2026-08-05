@@ -1,0 +1,180 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    }
+
+.container{
+    max-width: 856px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 12px;
+}
+
+body{
+	font-family:"Noto Sans TC",sans-serif;
+	line-height: 1.2;
+	letter-spacing: 2px;
+}
+p{
+    line-height: 1.5;
+}
+.header-title{
+    background-image: url(https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week1/hero.png?raw=true);
+    height: 400px;
+    padding: 151px 0px;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+}
+.header-title h2{
+    color:#FFFFFF;
+    font-size: 40px;
+    font-weight: 700;
+    margin: 0;
+    margin-bottom: 16px;
+    padding: 0;
+}
+.header-title p{
+    color: #ffff;
+    font-size: 28px;
+    margin: 0;
+    padding: 0;
+}
+.list-title{
+    background: #F5FEE7;
+    margin-top: 64px;
+    margin-bottom: 64px;
+    padding: 32px;
+    text-align: center;
+}
+.list-title h1{
+    font-size: 20px;
+    font-weight: 700;
+    color: #57A203;
+    text-align: center;
+    margin-bottom: 12px;
+}
+.wrap{
+    max-width: 1076px;
+    width: 100%;
+    margin: 0 auto;
+}
+/* 圖片排版 */
+.section-img{
+    display: block;
+    max-width: 1076px;
+    width: 100%;
+    height: auto ;
+    margin:48px auto 24px;
+    
+}
+/* 文字高度 */
+.list-mb8{
+    margin-bottom: 8px;
+}
+.list1-title{
+    max-width: 856px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 0;
+    margin-bottom: 48px;
+    padding-bottom: 48px;
+    padding-left: 0;
+    padding-right: 0;
+    border-bottom: 1px solid #DEE2E6;
+}
+
+.list1-title h2{
+    font-size: 24px;
+    font-weight: 700;
+    color: #212529;
+    margin-bottom: 24px;
+}
+.list1-title p{
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: #57A203;
+    letter-spacing: 1px;
+}
+.brand-mb16{
+    margin-bottom:16px;
+}
+.brand-mb12{
+    margin-bottom: 12px;
+}
+.list-border{
+    padding-left: 12px; 
+    border-left: 3px solid #DEE2E6; 
+}
+.list-type{
+    padding-left: 8px;
+    list-style-type:disc ;
+    list-style-position: inside;
+}
+.list-gr{
+    display: block;
+    color: #57A203;
+    border: bottom 1px solid #57A203;
+}
+/* 頁尾 */
+footer{
+    background: #F8F9FA;
+    justify-content: center;
+    text-align: center;
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+footer p {
+    font-size: 14px;
+    color: #6C757D;
+}
